@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MyU - بوابة الخدمات الطلابية</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            background-image: url('campus.jpg');
+            background-size: cover;
+            background-position: center;
+        }
+        .login-container {
+            background-color: rgba(60, 60, 60, 0.88); /* رمادي غامق شفاف زي الصورة */
+            backdrop-filter: blur(8px);
+            padding: 25px 30px;
+            border-radius: 20px;
+            width: 360px;
+            text-align: center;
+            color: white;
+        }
+        .login-container .logo { font-size: 70px; font-weight: bold; margin-bottom: 10px; }
+        .logo .my { color: #00c2cb; } /* اللون الفيروزي بتاع My */
+        .logo .u { color: #e63946; }  /* اللون الاحمر بتاع U */
+        .login-container h2 { margin: 0; font-size: 20px; font-weight: normal; }
+        .login-container p { margin: 5px 0 20px 0; font-size: 13px; color: #bbb; }
+        .input-group { display: flex; margin-bottom: 12px; background: #e9e9e9; border-radius: 2px; }
+        .input-group .icon { background-color: #d1d1d1; color: #666; padding: 12px 15px; display: flex; align-items: center; }
+        .input-group input { width: 100%; padding: 12px; border: none; outline: none; font-size: 15px; background: transparent; text-align: right; }
+        .options { display: flex; justify-content: flex-start; align-items: center; font-size: 14px; margin: 10px 0 15px 0; gap: 8px; }
+        .options input[type="checkbox"] { appearance: none; width: 40px; height: 22px; background: #777; border-radius: 11px; position: relative; cursor: pointer; }
+        .options input[type="checkbox"]::after { content: ''; position: absolute; width: 18px; height: 18px; background: white; border-radius: 50%; top: 2px; right: 2px; transition: 0.2s; }
+        .options input[type="checkbox"]:checked { background: #00c2cb; }
+        .options input[type="checkbox"]:checked::after { right: 20px; }
+        .login-btn { width: 100%; padding: 12px; background-color: #666; color: #aaa; border: none; border-radius: 2px; font-size: 16px; cursor: pointer; margin-bottom: 15px; }
+        .login-btn i { margin-left: 8px; }
+        .links { display: flex; flex-direction: column; align-items: flex-end; gap: 8px; font-size: 14px; }
+        .links a { color: #ccc; text-decoration: none; }
+        .footer { position: absolute; bottom: 0; width: 100%; background-color: rgba(50, 50, 50, 0.9); color: #ccc; text-align: center; padding: 8px 0; font-size: 11px; }
+    </style>
+</head>
+<body>
+    <div class="login-container">
+        <div class="logo"><span class="my">My</span><span class="u">U</span></div>
+        <h2>بوابة الخدمات الطلابية</h2>
+        <p>نظام ابن الهيثم - جامعة العاصمة</p>
+        
+        <form action="dashboard.html">
+            <div class="input-group">
+                <span class="icon"><i class="fa-solid fa-user"></i></span>
+                <input type="text" placeholder="اسم المستخدم" required>
+            </div>
+            <div class="input-group">
+                <span class="icon"><i class="fa-solid fa-lock"></i></span>
+                <input type="password" placeholder="كلمة المرور" required>
+            </div>
+            
+            <div class="options">
+                <label>تذكرنى</label>
+                <input type="checkbox" checked>
+            </div>
+
+            <button type="submit" class="login-btn"><i class="fa-solid fa-key"></i> دخول</button>
+            
+            <div class="links">
+                <a href="#">نسيت كلمة المرور</a>
+                <a href="#">English</a>
+            </div>
+        </form>
+    </div>
+
+    <footer class="footer">
+        سياسة خصوصية وأمن البيانات <i class="fa-solid fa-shield-halved"></i>
+    </footer>
+</body>
+</html>

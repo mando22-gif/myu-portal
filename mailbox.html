@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>صندوق البريد - MyU</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        body { font-family: 'Segoe UI', Arial, sans-serif; background-color: #f4f4f4; margin: 0; }
+        .header { background-color: #4a4a4a; color: white; padding: 15px 30px; display: flex; justify-content: space-between; align-items: center; }
+        .header a { color: white; text-decoration: none; }
+        .container { padding: 30px; max-width: 900px; margin: auto; background: white; border-radius: 8px; margin-top: 20px; }
+        .mailbox-top { display: flex; justify-content: flex-start; gap: 10px; margin-bottom: 20px; }
+        .btn { padding: 10px 20px; border: none; border-radius: 4px; cursor: pointer; font-size: 15px; }
+        .btn-gray { background-color: #6c757d; color: white; }
+        .mailbox-box { border: 1px solid #ddd; border-radius: 4px; width: 200px; }
+        .mailbox-item { padding: 12px 15px; border-bottom: 1px solid #eee; cursor: pointer; }
+        .mailbox-item:last-child { border-bottom: none; }
+        .mailbox-item:hover { background-color: #f8f9fa; }
+        h2 { margin-top: 0; }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <h1>صندوق البريد</h1>
+        <a href="dashboard.html"><i class="fa-solid fa-arrow-right"></i> رجوع</a>
+    </header>
+
+    <main class="container">
+        <div class="mailbox-top">
+            <button class="btn btn-gray">إنشاء رسالة</button>
+        </div>
+
+        <div class="mailbox-box">
+            <div class="mailbox-item">صندوق الوارد</div>
+            <div class="mailbox-item">صندوق الصادر</div>
+        </div>
+    </main>
+</body>
+</html>

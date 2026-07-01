@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>رفع الصورة الشخصية - MyU</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        body { font-family: 'Segoe UI', Arial, sans-serif; background-color: #f4f4f4; margin: 0; padding: 30px; }
+       .container { max-width: 900px; margin: auto; background: white; padding: 25px; border-radius: 8px; box-shadow: 0 0 10px rgba(0,0,0,0.1); }
+       .title { font-size: 20px; font-weight: bold; margin-bottom: 20px; color: #333; }
+        
+       .content { display: flex; gap: 30px; align-items: flex-start; }
+        
+       .photo-section { text-align: center; }
+       .photo-box { 
+            width: 180px; 
+            height: 220px; 
+            border: 1px solid #ccc; 
+            padding: 5px; 
+            background: #fff;
+            margin-bottom: 15px;
+        }
+       .photo-box img { width: 100%; height: 100%; object-fit: cover; }
+        
+       .change-btn { 
+            background: #ffc107; 
+            color: #000; 
+            border: none; 
+            padding: 10px 20px; 
+            border-radius: 4px; 
+            cursor: pointer; 
+            font-size: 14px; 
+            font-weight: bold;
+        }
+       .change-btn i { margin-left: 5px; }
+        #fileInput { display: none; }
+
+       .rules-box { 
+            background: #fff3cd; 
+            border: 1px solid #ffeeba; 
+            color: #856404; 
+            padding: 20px; 
+            border-radius: 5px; 
+            flex: 1;
+            font-size: 14px;
+            line-height: 2;
+        }
+       .rules-box ul { margin: 0; padding-right: 20px; }
+       .rules-box li { margin-bottom: 8px; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1 class="title">رفع الصورة الشخصية</h1>
+        
+        <div class="content">
+            <div class="photo-section">
+                <div class="photo-box">
+                    <img id="studentPhoto" src="https://i.imgur.com/8Km9t7u.jpg" alt="الصورة الشخصية">
+                </div>
+                <button class="change-btn" onclick="document.getElementById('fileInput').click()">
+                    <i class="fa-solid fa-cloud-arrow-up"></i> تغيير الصورة
+                </button>
+                <input type="file" id="fileInput" accept="image/jpeg, image/jpg, image/png" onchange="previewPhoto(event)">
+            </div>
+
+            <div class="rules-box">
+                <ul>
+                    <li>يجب أن تكون الصورة الشخصية ذات خلفية بيضاء</li>
+                    <li>يجب أن تكون ملامح الوجه واضحة بالكامل في الصورة.</li>
+                    <li>يجب أن تحتوي الصورة على وجه الطالب فقط</li>
+                    <li>يجب الا يقل عرض الصورة عن 500 نقطة (Pixel) و الا يقل ارتفاع الصورة عن 656 (Pixel).</li>
+                    <li>يجب أن يكون امتداد الصورة من النوع : JPG, JPEG, PNG</li>
+                    <li>تنويه : سوف يتم طباعة هذه الصورة على الكارنيه الجامعي الخاص بالطالب.</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+<script>
+    function previewPhoto(event) {
+        const file = event.target.files[0];
+        if (file) {
+            const reader = new FileReader();
+            reader.onload = function(e) {
+                document.getElementById('studentPhoto').src = e.target.result;
+            }
+            reader.readAsDataURL(file);
+            alert('تم تغيير الصورة بنجاح');
+        }
+    }
+</script>
+</body>
+</html>

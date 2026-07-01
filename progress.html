@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>تقدم الساعات - MyU</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        body { font-family: 'Segoe UI', Arial, sans-serif; background-color: #f4f4f4; margin: 0; padding: 20px; }
+        .container { max-width: 1100px; margin: auto; background: white; padding: 20px; border-radius: 8px; box-shadow: 0 0 10px rgba(0,0,0,0.1); }
+        .header { display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid #eee; padding-bottom: 15px; margin-bottom: 20px; }
+        .header h1 { margin: 0; }
+        .print-btn { background: #6c757d; color: white; border: none; padding: 8px 15px; border-radius: 4px; cursor: pointer; }
+        .student-info { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; font-size: 15px; margin-bottom: 25px; }
+        .student-info b { color: #333; }
+        .gpa-box { grid-column: span 3; background: #e8f5e9; padding: 10px; border-radius: 6px; text-align: center; font-weight: bold; color: #2e7d32; }
+        table { width: 100%; border-collapse: collapse; text-align: center; font-size: 14px; }
+        th, td { border: 1px solid #ddd; padding: 8px; }
+        thead { background-color: #f2f2f2; }
+        .level-title { background-color: #e9e9e9; font-weight: bold; text-align: center; }
+        .pass { color: green; font-weight: bold; font-size: 18px; }
+        .fail { color: red; font-weight: bold; font-size: 18px; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>تقدم الساعات</h1>
+            <button class="print-btn" onclick="window.print()"><i class="fa-solid fa-print"></i> طباعة</button>
+        </div>
+
+        <div class="student-info">
+            <div><b>الاسم:</b> محمد احمد عبدالستار على</div>
+            <div><b>الكود:</b>352502668</div>
+            <div><b>البرنامج:</b> مجموعة العلوم الطبيعية</div>
+            <div><b>الساعات المطلوبة:</b> 36</div>
+            <div><b>ساعات النجاح:</b> 22.0</div>
+            <div><b>الساعات الإجباري:</b> 18</div> 
+            <div><b>الساعات الاختياري:</b> 4</div> 
+            <div><b>ساعات المشروع:</b> 0</div>
+            <div class="gpa-box"><b>GPA التراكمي:</b> 2.81 من 4.00</div>
+        </div>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>الكود</th>
+                    <th>المقرر</th>
+                    <th>الساعات المعتمدة</th>
+                    <th>نوع المقرر</th>
+                    <th>المتطلب السابق</th>
+                    <th>كود المجموعة الاختيارية</th>
+                    <th>عدد المقررات الاختيارية المطلوبة</th>
+                    <th>ناجح</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr><td colspan="8" class="level-title">المستوى الأول</td></tr>
+                <!-- الترم الاول 2025-2026 الاول -->
+                <tr><td>Zoo1103</td><td>Principals of Zoology</td><td>2</td><td>اجباري</td><td></td><td></td><td></td><td class="pass">✓</td></tr>
+                <tr><td>Uni1101</td><td>English Language for Science</td><td>2</td><td>اجباري</td><td></td><td></td><td></td><td class="pass">✓</td></tr>
+                <tr><td>Uni0006</td><td>تاريخ وفلسفة العلوم</td><td>2</td><td>اختياري</td><td></td><td></td><td></td><td class="pass">✓</td></tr>
+                <tr><td>Com1101</td><td>Introduction to Computer Science</td><td>2</td><td>اجباري</td><td></td><td></td><td></td><td class="fail">✗</td></tr>
+                <tr><td>Mat1101</td><td>General Mathematics I (Calculus I)</td><td>2</td><td>اجباري</td><td></td><td></td><td></td><td class="fail">✗</td></tr>
+                <tr><td>Mat1103</td><td>General Mathematics II (Introduction to Algebra)</td><td>2</td><td>اجباري</td><td></td><td></td><td></td><td class="fail">✗</td></tr>
+                <tr><td>Phy1101</td><td>General Physics I</td><td>2</td><td>اجباري</td><td></td><td></td><td></td><td class="fail">✗</td></tr>
+                <tr><td>Phy1103</td><td>Practical Physics I</td><td>1</td><td>اجباري</td><td></td><td></td><td></td><td class="fail">✗</td></tr>
+                <tr><td>Chm1101</td><td>General Chemistry I</td><td>2</td><td>اجباري</td><td></td><td></td><td></td><td class="fail">✗</td></tr>
+                <tr><td>Chm1103</td><td>Practical Chemistry I</td><td>1</td><td>اجباري</td><td></td><td></td><td></td><td class="fail">✗</td></tr>
+                
+                <!-- الترم التاني 2025-2026 التاني -->
+                <tr><td>Uni1202</td><td>Information Technology</td><td>2</td><td>اجباري</td><td></td><td></td><td></td><td class="pass">✓</td></tr>
+                <tr><td>Com1202</td><td>Introduction to Programming</td><td>2</td><td>اجباري</td><td></td><td></td><td></td><td class="pass">✓</td></tr>
+                <tr><td>Mat1202</td><td>General Mathematics III (Calculus II)</td><td>2</td><td>اجباري</td><td></td><td></td><td></td><td class="pass">✓</td></tr>
+                <tr><td>Phy1202</td><td>General Physics II</td><td>2</td><td>اجباري</td><td></td><td></td><td></td><td class="pass">✓</td></tr>
+                <tr><td>Chm1202</td><td>General Chemistry II</td><td>2</td><td>اجباري</td><td></td><td></td><td></td><td class="pass">✓</td></tr>
+                <tr><td>Bot1103</td><td>Introduction to Botany</td><td>2</td><td>اجباري</td><td></td><td></td><td></td><td class="pass">✓</td></tr>
+                <tr><td>Uni0011</td><td>الأمان المعمل</td><td>2</td><td>اختياري</td><td></td><td></td><td></td><td class="pass">✓</td></tr>
+                <tr><td>Phy1204</td><td>Practical Physics II</td><td>1</td><td>اجباري</td><td></td><td></td><td></td><td class="pass">✓</td></tr>
+                <tr><td>Chm1204</td><td>Practical Chemistry II</td><td>1</td><td>اجباري</td><td></td><td></td><td></td><td class="pass">✓</td></tr>
+                <tr><td>Mat1204</td><td>General Mathematics IV (Mechanics I)</td><td>2</td><td>اجباري</td><td></td><td></td><td></td><td class="fail">✗</td></tr>
+
+                <!-- باقي المواد الاختيارية لسه -->
+                <tr><td>Uni0001</td><td>أسس علم الحاسبات</td><td>2</td><td>اختياري</td><td></td><td></td><td></td><td></td></tr>
+                <tr><td>Uni0002</td><td>تاريخ مصر القديم</td><td>2</td><td>اختياري</td><td></td><td></td><td></td><td></td></tr>
+                <tr><td>Uni0003</td><td>تاريخ مصر الحديث</td><td>2</td><td>اختياري</td><td></td><td></td><td></td><td></td></tr>
+                <tr><td>Uni0004</td><td>علم النفس والاجتماع</td><td>2</td><td>اختياري</td><td></td><td></td><td></td><td></td></tr>
+                <tr><td>Uni0005</td><td>الثقافة البيئية</td><td>2</td><td>اختياري</td><td></td><td></td><td></td><td></td></tr>
+                <tr><td>Uni0007</td><td>الفلسفة والتفكير النقدي</td><td>2</td><td>اختياري</td><td></td><td></td><td></td><td></td></tr>
+                <tr><td>Uni0008</td><td>أخلاقيات مزاولة المهنة</td><td>2</td><td>اختياري</td><td></td><td></td><td></td><td></td></tr>
+                <tr><td>Uni0009</td><td>مهارات التواصل</td><td>2</td><td>اختياري</td><td></td><td></td><td></td><td></td></tr>
+                <tr><td>Uni0010</td><td>الابتكار وريادة الأعمال</td><td>2</td><td>اختياري</td><td></td><td></td><td></td><td></td></tr>
+                <tr><td>Uni0012</td><td>الصحة واللياقة</td><td>2</td><td>اختياري</td><td></td><td></td><td></td><td></td></tr>
+                <tr><td>Uni0013</td><td>كتابة ونشر البحوث العلمية</td><td>2</td><td>اختياري</td><td></td><td></td><td></td><td></td></tr>
+                <tr><td>Uni0014</td><td>التنوع الحيوي والتنمية المستدامة</td><td>2</td><td>اختياري</td><td></td><td></td><td></td><td></td></tr>
+                <tr><td>Uni0016</td><td>التغيرات المناخية</td><td>2</td><td>اختياري</td><td></td><td></td><td></td><td></td></tr>
+                <tr><td>Uni0017</td><td>العلوم السياسية والعلاقات الدولية</td><td>2</td><td>اختياري</td><td></td><td></td><td></td><td></td></tr>
+            </tbody>
+        </table>
+    </div>
+</body>
+</html>
